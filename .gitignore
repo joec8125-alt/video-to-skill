@@ -1,0 +1,15 @@
+# Whisper model cache
+__pycache__/
+*.pyc
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Local-only test outputs
+test-output/
+work-sample/

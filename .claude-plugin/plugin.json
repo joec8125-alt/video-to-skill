@@ -1,0 +1,13 @@
+{
+  "name": "video-to-skill",
+  "version": "0.1.0",
+  "description": "Distill a video into structured notes, then turn those notes into either a Claude Code skill or a single-page HTML app mockup.",
+  "author": {
+    "name": "jcameron",
+    "email": "jcameron@decades-cg.com"
+  },
+  "homepage": "",
+  "repository": "",
+  "license": "MIT",
+  "keywords": ["video", "transcription", "skill-generation", "mockup", "whisper"]
+}
