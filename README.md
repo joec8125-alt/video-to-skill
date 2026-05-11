@@ -5,7 +5,7 @@ A two-skill Claude Code plugin that turns a video into either a **Claude Code sk
 ## Install
 
 ```bash
-/plugin marketplace add https://github.com/joe-cameron/video-to-skill
+/plugin marketplace add https://github.com/joec8125-alt/video-to-skill
 /plugin install video-to-skill
 ```
 
